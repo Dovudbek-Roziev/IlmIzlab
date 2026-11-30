@@ -5,10 +5,12 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { colors } from '../src/design/tokens';
 import { lessons } from '../src/content/lessons';
 import { saveAttempt } from '../src/database/progress';
+import { useStudyActivity } from '../src/features/useStudyActivity';
 import { Ohm } from '../src/simulations/Ohm';
 export default function LessonScreen(){
  const {id}=useLocalSearchParams<{id:string}>();
  const lesson=lessons.find(l=>l.id===id);
+ const touch=useStudyActivity(lesson?.id,lesson?.subject);
  const [answers,setAnswers]=useState<Record<number,number>>({});
  const [submitted,setSubmitted]=useState(false);
  const [saving,setSaving]=useState(false);
@@ -24,7 +26,7 @@ export default function LessonScreen(){
  const text={color:colors.text,fontSize:16,lineHeight:24};
  const heading={color:colors.primary,fontSize:19,fontWeight:'700' as const};
  const card={backgroundColor:colors.surface,borderRadius:20,padding:18,gap:12};
- return <SafeAreaView style={{flex:1,backgroundColor:colors.background}}><ScrollView contentContainerStyle={{padding:20,gap:16}}>
+ return <SafeAreaView style={{flex:1,backgroundColor:colors.background}}><ScrollView onTouchStart={touch} onScrollBeginDrag={touch} contentContainerStyle={{padding:20,gap:16}}>
  <Pressable onPress={()=>router.canGoBack()?router.back():router.replace('/subjects')}><Text style={heading}>‹ Orqaga</Text></Pressable>
  {!lesson?<Text style={text}>Dars topilmadi</Text>:<>
  <Text style={{...heading,color:colors.highlight}}>{lesson.module} · {lesson.minutes} daq</Text>
