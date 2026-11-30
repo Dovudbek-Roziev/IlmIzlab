@@ -9,6 +9,8 @@ export const lessons: Lesson[] = [{
  {type:'formula',expression:'I = U / R',explanation:'I — amper (A), U — volt (V), R — om (Ω). Formula ideal rezistiv zanjir uchun.'},
  {type:'example',title:'12 V va 6 Ω',steps:['U = 12 V, R = 6 Ω','I = 12 / 6','I = 2 A']},
  {type:'simulation',id:'ohm'},
+ {type:'practice',title:'Mustaqil mashq 1',question:'Ideal zanjirda U = 12 V va R = 8 Ω. Tok kuchini hisoblang.',unit:'A',answer:1.5,tolerance:0.001,hint:'I = U / R. 12 ni 8 ga bo‘ling.',explanation:'I = 12 / 8 = 1.5 A.'},
+ {type:'practice',title:'Mustaqil mashq 2',question:'U = 12 V va I = 3 A. Qarshilikni toping.',unit:'Ω',answer:4,tolerance:0.001,hint:'Om qonunidan R = U / I.',explanation:'R = 12 / 3 = 4 Ω.'},
  {type:'text',title:'Xavfsizlik',body:'Bu virtual model. Haqiqiy avtomobil akkumulyatorida qisqa tutashuv xavfli. Amaliy ishni malakali ustoz nazoratida bajaring.'}
  ],
  quiz:[{question:'12 V va 4 Ω bo‘lsa, tok qancha?',choices:['48 A','3 A','0.33 A'],correct:1,explanation:'I = 12 / 4 = 3 A.'},{question:'Kuchlanish o‘zgarmasa, qarshilik ikki baravar oshganda tok nima qiladi?',choices:['Ikki baravar kamayadi','Ikki baravar oshadi','O‘zgarmaydi'],correct:0,explanation:'I = U / R, shuning uchun tok qarshilikka teskari proporsional.'}]
