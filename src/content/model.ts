@@ -1,0 +1,9 @@
+import type { SubjectId } from '../design/tokens';
+export type Block =
+ | {type:'text'; title:string; body:string}
+ | {type:'formula'; expression:string; explanation:string}
+ | {type:'example'; title:string; steps:string[]}
+ | {type:'glossary'; terms:{uz:string;ru:string;en:string}[]}
+ | {type:'code'; language:string; code:string}
+ | {type:'simulation'; id:'ohm'};
+export type Lesson = {id:string;subject:SubjectId;level:1|2|3|4;module:string;title:string;minutes:number;objectives:string[];blocks:Block[];quiz:{question:string;choices:string[];correct:number;explanation:string}[];review:'draft'|'reviewed'};
