@@ -1,0 +1,29 @@
+import { useState } from 'react';
+import { useLocalSearchParams, router } from 'expo-router';
+import { ScrollView, View, Text, Pressable } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { colors } from '../src/design/tokens';
+import { lessons } from '../src/content/lessons';
+import { Ohm } from '../src/simulations/Ohm';
+export default function LessonScreen(){
+ const {id}=useLocalSearchParams<{id:string}>();
+ const lesson=lessons.find(l=>l.id===id);
+ const [answers,setAnswers]=useState<Record<number,number>>({});
+ const [submitted,setSubmitted]=useState(false);
+ const text={color:colors.text,fontSize:16,lineHeight:24};
+ const heading={color:colors.primary,fontSize:19,fontWeight:'700' as const};
+ const card={backgroundColor:colors.surface,borderRadius:20,padding:18,gap:12};
+ return <SafeAreaView style={{flex:1,backgroundColor:colors.background}}><ScrollView contentContainerStyle={{padding:20,gap:16}}>
+ <Pressable onPress={()=>router.canGoBack()?router.back():router.replace('/subjects')}><Text style={heading}>‹ Orqaga</Text></Pressable>
+ {!lesson?<Text style={text}>Dars topilmadi</Text>:<>
+ <Text style={{...heading,color:colors.highlight}}>{lesson.module} · {lesson.minutes} daq</Text>
+ <Text style={{...text,fontSize:30,lineHeight:38,fontWeight:'800'}}>{lesson.title}</Text>
+ {lesson.review==='draft'&&<Text style={{color:colors.highlight}}>Sinov darsi · Tahrir va tekshiruv davom etmoqda</Text>}
+ <View style={card}><Text style={heading}>Dars maqsadlari</Text>{lesson.objectives.map((o,i)=><Text key={i} style={text}>• {o}</Text>)}</View>
+ {lesson.blocks.map((b,i)=><View key={i} style={card}>{b.type==='text'?<><Text style={heading}>{b.title}</Text><Text style={text}>{b.body}</Text></>:b.type==='formula'?<><Text selectable style={{...heading,fontSize:28}}>{b.expression}</Text><Text style={text}>{b.explanation}</Text></>:b.type==='example'?<><Text style={heading}>{b.title}</Text>{b.steps.map((s,j)=><Text key={j} style={text}>{j+1}. {s}</Text>)}</>:b.type==='glossary'?<><Text style={heading}>Atamalar</Text>{b.terms.map((t,j)=><View key={j}><Text style={text}>{t.uz}</Text><Text style={{color:colors.muted}}>{t.ru} · {t.en}</Text></View>)}</>:b.type==='code'?<><Text style={heading}>{b.language}</Text><Text selectable style={{...text,fontFamily:'monospace'}}>{b.code}</Text></>:<Ohm/>}</View>)}
+ <Text style={heading}>Bilimingizni tekshiring</Text>
+ {lesson.quiz.map((q,i)=><View key={i} style={card}><Text style={text}>{i+1}. {q.question}</Text>{q.choices.map((c,j)=><Pressable key={j} disabled={submitted} accessibilityRole="button" accessibilityState={{selected:answers[i]===j}} onPress={()=>setAnswers(a=>({...a,[i]:j}))} style={{padding:14,borderRadius:12,borderWidth:1,borderColor:submitted&&j===q.correct?colors.primary:answers[i]===j?colors.highlight:colors.border}}><Text style={text}>{c}</Text></Pressable>)}{submitted&&<Text style={{color:answers[i]===q.correct?colors.primary:colors.danger}}>{answers[i]===q.correct?'To‘g‘ri. ':'Xato. '}{q.explanation}</Text>}</View>)}
+ {submitted?<><Text style={heading}>Natija: {lesson.quiz.filter((q,i)=>answers[i]===q.correct).length}/{lesson.quiz.length}</Text><Pressable onPress={()=>{setAnswers({});setSubmitted(false)}}><Text style={heading}>Qayta ishlash</Text></Pressable></>:<Pressable disabled={Object.keys(answers).length!==lesson.quiz.length} onPress={()=>setSubmitted(true)} style={{backgroundColor:colors.primary,padding:16,borderRadius:14,opacity:Object.keys(answers).length===lesson.quiz.length?1:0.5}}><Text style={{color:colors.background,fontWeight:'800',textAlign:'center'}}>Tekshirish</Text></Pressable>}
+ </>}
+ </ScrollView></SafeAreaView>;
+}
