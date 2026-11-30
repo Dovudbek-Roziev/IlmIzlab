@@ -1,6 +1,7 @@
 import type { Lesson } from './model';
 import { foundationLessons } from './foundation';
-export const lessons: Lesson[] = [...foundationLessons, {
+import { computerLesson } from './computer';
+export const lessons: Lesson[] = [computerLesson, ...foundationLessons.filter(l=>l.id!==computerLesson.id), {
  id:'auto-ohm-01',subject:'auto',level:1,module:'Elektr asoslari',title:'Om qonuni',minutes:15,review:'draft',
  objectives:['Kuchlanish, tok va qarshilikni farqlash','Om qonuni bilan tokni hisoblash'],
  blocks:[
