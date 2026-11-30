@@ -1,5 +1,20 @@
-import { Text,View } from 'react-native';
+import { useCallback,useState } from 'react';
+import { useFocusEffect } from 'expo-router';
+import { Text,View,ScrollView,ActivityIndicator } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Ionicons } from '@expo/vector-icons';
-import { colors } from '../../src/design/tokens';
-export default function Progress(){return <SafeAreaView style={{flex:1,backgroundColor:colors.background,padding:20,gap:20}}><Text style={{color:colors.text,fontSize:30,fontWeight:'800'}}>Natijalar</Text><View style={{backgroundColor:colors.surface,borderRadius:24,padding:24,gap:12}}><Ionicons name="stats-chart-outline" size={40} color={colors.primary}/><Text style={{color:colors.text,fontSize:20,fontWeight:'700'}}>O‘quv statistikasi</Text><Text style={{color:colors.muted,lineHeight:22}}>Darslar va natijalarni hisoblash tizimi hali ulanmagan.</Text></View></SafeAreaView>}
+import { colors,subjects } from '../../src/design/tokens';
+import { lessons } from '../../src/content/lessons';
+import { getProgress } from '../../src/database/progress';
+export default function Progress(){
+ const [rows,setRows]=useState<Awaited<ReturnType<typeof getProgress>>>([]);
+ const [status,setStatus]=useState<'loading'|'ready'|'error'>('loading');
+ useFocusEffect(useCallback(()=>{let active=true;setStatus('loading');getProgress().then(r=>{if(active){setRows(r);setStatus('ready')}}).catch(()=>{if(active)setStatus('error')});return()=>{active=false}},[]));
+ const known=rows.filter(r=>lessons.some(l=>l.id===r.lessonId&&l.subject===r.subjectId));
+ return <SafeAreaView edges={['top','left','right']} style={{flex:1,backgroundColor:colors.background}}><ScrollView contentContainerStyle={{padding:20,gap:16}}>
+ <Text style={{color:colors.text,fontSize:30,fontWeight:'800'}}>Natijalar</Text>
+ {status==='loading'?<ActivityIndicator color={colors.primary}/>:status==='error'?<Text style={{color:colors.danger}}>Natijalarni yuklab bo‘lmadi. Sahifaga qayta kiring.</Text>:<>
+ <View style={{backgroundColor:colors.elevated,padding:24,borderRadius:24,gap:10}}><Text style={{color:colors.muted}}>Jami test urinishlari</Text><Text style={{color:colors.primary,fontSize:38,fontWeight:'800'}}>{known.reduce((n,r)=>n+r.attempts,0)}</Text><Text style={{color:colors.text}}>Test ishlangan darslar: {known.length} / {lessons.length}</Text></View>
+ {subjects.map(s=>{const total=lessons.filter(l=>l.subject===s.id).length;const done=known.filter(r=>r.subjectId===s.id);const avg=done.length?Math.round(done.reduce((n,r)=>n+r.best,0)/done.length):null;return <View key={s.id} style={{backgroundColor:colors.surface,borderRadius:20,padding:18,gap:10}}><Text style={{color:s.color,fontSize:18,fontWeight:'700'}}>{s.title}</Text><Text style={{color:colors.text}}>{total?done.length+' / '+total+' test ishlangan':'Darslar hali mavjud emas'}</Text>{total>0&&<View style={{height:8,backgroundColor:colors.background,borderRadius:8,overflow:'hidden'}}><View style={{height:8,width:`${done.length/total*100}%`,backgroundColor:s.color}}/></View>}<Text style={{color:colors.muted}}>{avg===null?'Hali natija yo‘q':'Eng yaxshi ballar o‘rtachasi: '+avg+'%'}</Text></View>})}
+ </>}
+ </ScrollView></SafeAreaView>;
+}
