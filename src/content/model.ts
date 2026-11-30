@@ -6,5 +6,6 @@ export type Block =
  | {type:'glossary'; terms:{uz:string;ru:string;en:string}[]}
  | {type:'code'; language:string; code:string}
  | {type:'diagram';title:string;alt:string;caption:string;nodes:{label:string;detail:string;link?:string}[]}
+ | {type:'practice';title:string;question:string;unit:string;answer:number;tolerance:number;hint:string;explanation:string}
  | {type:'simulation'; id:'ohm'};
 export type Lesson = {id:string;subject:SubjectId;level:1|2|3|4;module:string;title:string;minutes:number;objectives:string[];blocks:Block[];quiz:{question:string;choices:string[];correct:number;explanation:string}[];review:'draft'|'reviewed'};
