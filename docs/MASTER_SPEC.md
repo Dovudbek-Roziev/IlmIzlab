@@ -4,7 +4,7 @@
 Build an offline-first Uzbek learning platform from fundamentals to advanced professional practice. Do not equate course completion with professional certification.
 
 ## Experience
-Home: daily plan, continue learning, subject cards, actual progress. Academy: visual level roadmap, prerequisites, module overview. Lesson: objectives, plain Uzbek theory, illustrated explanation, worked examples, interactive practice, quiz with feedback, notes and bookmarks. Search across subjects. Profile: study goals, achievements and history. No fake progress or decorative controls.
+Home: today's activity, continue learning, subject cards, actual progress. No mandatory daily time target. Academy: visual level roadmap, prerequisites, module overview. Lesson: objectives, plain Uzbek theory, illustrated explanation, worked examples, interactive practice, quiz with feedback, notes and bookmarks. Search across subjects. Profile: local name, optional surname, achievements, bookmarks, notes, settings, backup and history. No fake progress or decorative controls.
 
 ## Content contract
 Stable ID, academy, level, module, prerequisites, estimated duration, objectives, theory blocks, glossary (Uzbek/Russian/English), worked examples, visual assets with alt text and provenance, simulation references, exercises, answer explanations and review status. Each module ends with practical assessment. Publish only reviewed material; distinguish draft from available lessons.
@@ -23,3 +23,6 @@ Expo React Native TypeScript, Expo Router, SQLite migrations, local assets, acce
 8. Preview APK after passing checks.
 
 Each stage: inspect existing files, implement, test, document limitations, commit. Do not claim tests passed without execution. Do not delete old repositories or publish paid builds without permission.
+
+## Confirmed product decisions
+No registration, login, password or server account. First launch asks for name and optional surname only. No mandatory daily study duration or time allocation. Track active study time automatically per academy, excluding background and idle time. Learners choose any subject freely and resume their last lesson. Navigation labels: Bosh sahifa, Fanlar, Natijalar, Profil.
