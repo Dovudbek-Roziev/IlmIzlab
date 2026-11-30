@@ -4,6 +4,7 @@ export const lessons: Lesson[] = [{
  objectives:['Kuchlanish, tok va qarshilikni farqlash','Om qonuni bilan tokni hisoblash'],
  blocks:[
  {type:'text',title:'Elektr zanjiri',body:'Kuchlanish elektr zaryadlarini harakatga keltiruvchi potensiallar farqidir. Tok — vaqt birligida o‘tgan zaryad. Qarshilik tokka qarshilik ko‘rsatadi.'},
+ {type:'diagram',title:'Elektr kattaliklari orasidagi bog‘lanish',alt:'Kuchlanish va qarshilik tok kuchini belgilaydi',caption:'Bu sababiy bog‘lanish modeli, elektr ulanish sxemasi emas. Qarshilik o‘zgarmasa kuchlanish oshishi bilan tok oshadi.',nodes:[{label:'U — Kuchlanish',detail:'Potensiallar farqi, volt (V)'},{label:'R — Qarshilik',detail:'Tokni cheklovchi kattalik, om (Ω)',link:'U va R birgalikda hisobga olinadi'},{label:'I — Tok kuchi',detail:'I = U / R, amper (A)',link:'Om qonuni'}]},
  {type:'glossary',terms:[{uz:'Kuchlanish',ru:'Напряжение',en:'Voltage'},{uz:'Tok kuchi',ru:'Сила тока',en:'Current'},{uz:'Qarshilik',ru:'Сопротивление',en:'Resistance'}]},
  {type:'formula',expression:'I = U / R',explanation:'I — amper (A), U — volt (V), R — om (Ω). Formula ideal rezistiv zanjir uchun.'},
  {type:'example',title:'12 V va 6 Ω',steps:['U = 12 V, R = 6 Ω','I = 12 / 6','I = 2 A']},
