@@ -1,0 +1,5 @@
+import { useLocalSearchParams,router } from 'expo-router';
+import { ScrollView,Text,Pressable,View } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+import { colors,subjects } from '../src/design/tokens';
+export default function Subject(){const {id}=useLocalSearchParams<{id:string}>();const subject=subjects.find(s=>s.id===id);return <SafeAreaView style={{flex:1,backgroundColor:colors.background}}><ScrollView contentContainerStyle={{padding:20,gap:16}}><Pressable onPress={()=>router.back()}><Text style={{color:colors.primary,paddingVertical:12}}>‹ Orqaga</Text></Pressable><Text style={{color:colors.text,fontSize:30,fontWeight:'800'}}>{subject?.title??'Fan topilmadi'}</Text>{subject&&['Boshlang‘ich','Amaliy','Ilg‘or','Yakuniy loyiha'].map((level,i)=><View key={level} style={{backgroundColor:colors.surface,padding:20,borderRadius:20,gap:8}}><Text style={{color:subject.color,fontWeight:'700'}}>0{i+1}</Text><Text style={{color:colors.text,fontSize:20,fontWeight:'700'}}>{level}</Text><Text style={{color:colors.muted}}>Darslar tayyorlanmoqda</Text></View>)}</ScrollView></SafeAreaView>}
