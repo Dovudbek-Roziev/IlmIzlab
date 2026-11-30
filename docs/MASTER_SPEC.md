@@ -1,0 +1,25 @@
+# IlmIzlab — Master specification
+
+## Mission
+Build an offline-first Uzbek learning platform from fundamentals to advanced professional practice. Do not equate course completion with professional certification.
+
+## Experience
+Home: daily plan, continue learning, subject cards, actual progress. Academy: visual level roadmap, prerequisites, module overview. Lesson: objectives, plain Uzbek theory, illustrated explanation, worked examples, interactive practice, quiz with feedback, notes and bookmarks. Search across subjects. Profile: study goals, achievements and history. No fake progress or decorative controls.
+
+## Content contract
+Stable ID, academy, level, module, prerequisites, estimated duration, objectives, theory blocks, glossary (Uzbek/Russian/English), worked examples, visual assets with alt text and provenance, simulation references, exercises, answer explanations and review status. Each module ends with practical assessment. Publish only reviewed material; distinguish draft from available lessons.
+
+## Engineering
+Expo React Native TypeScript, Expo Router, SQLite migrations, local assets, accessible reusable components. Verify SDK compatibility before pinning packages. Keep curriculum independent from UI and persistence. No arbitrary code execution. Use parameterized SQL, transactional backup restore and schema validation. No credentials in public repository.
+
+## Release process
+1. Design prototype and approval.
+2. Compatible Expo scaffold and navigation.
+3. Content schema, database and lesson renderer.
+4. One complete vertical slice per subject, verified before expanding.
+5. Expand curricula progressively; verify calculations, translations and examples.
+6. Interactive simulations, assessments, spaced review, analytics.
+7. Offline, accessibility, performance and Android device QA.
+8. Preview APK after passing checks.
+
+Each stage: inspect existing files, implement, test, document limitations, commit. Do not claim tests passed without execution. Do not delete old repositories or publish paid builds without permission.
