@@ -26,3 +26,6 @@ Each stage: inspect existing files, implement, test, document limitations, commi
 
 ## Confirmed product decisions
 No registration, login, password or server account. First launch asks for name and optional surname only. No mandatory daily study duration or time allocation. Track active study time automatically per academy, excluding background and idle time. Learners choose any subject freely and resume their last lesson. Navigation labels: Bosh sahifa, Fanlar, Natijalar, Profil.
+
+## Confirmed visual learning direction
+No video lessons or video downloads. Prioritize original structured diagrams, labeled illustrations, offline animations and interactive virtual laboratories across all six academies. Keep learning assets local and lightweight. Audio remains a proposed feature: optional feedback sounds and pronunciation or narration, with controls; confirm scope before implementation. Visuals must teach the underlying concepts, not merely decorate screens. Automotive and ECU experiments are simulations first; real practice requires appropriate supervision.
