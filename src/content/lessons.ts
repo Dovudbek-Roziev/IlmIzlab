@@ -12,7 +12,8 @@ import { ecuFirst30 } from './first30-ecu';
 import { physicsFirst30 } from './first30-physics';
 import { mathFirst30 } from './first30-math';
 import { englishFirst30 } from './first30-english';
-export const lessons: Lesson[] = [...itFirst30,...autoFirst30,...ecuFirst30,...physicsFirst30,...mathFirst30,...englishFirst30, ...batchB, ...ecuDiagnostics, ...autoPowerLessons, ...batchA, meterLesson, computerLesson, ...foundationLessons.filter(l=>l.id!==computerLesson.id), {
+import { itNext } from './it-next';
+export const lessons: Lesson[] = [...itNext, ...itFirst30,...autoFirst30,...ecuFirst30,...physicsFirst30,...mathFirst30,...englishFirst30, ...batchB, ...ecuDiagnostics, ...autoPowerLessons, ...batchA, meterLesson, computerLesson, ...foundationLessons.filter(l=>l.id!==computerLesson.id), {
  id:'auto-ohm-01',subject:'auto',level:1,module:'Elektr asoslari',title:'Om qonuni',minutes:15,review:'draft',
  objectives:['Kuchlanish, tok va qarshilikni farqlash','Om qonuni bilan tokni hisoblash'],
  blocks:[
