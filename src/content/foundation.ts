@@ -72,7 +72,7 @@ export const foundationLessons: Lesson[] = [
     "module": "Dvigatel asoslari",
     "title": "ECU nima?",
     "minutes": 15,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "ECU nima? mavzusini tushunish",
       "Virtual modelda signal yo‘lini izohlang."
@@ -137,7 +137,7 @@ export const foundationLessons: Lesson[] = [
     "module": "O‘lchov birliklari",
     "title": "Masofa, vaqt va tezlik",
     "minutes": 15,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Masofa, vaqt va tezlik mavzusini tushunish",
       "120 metrni 20 sekundda bosib o‘tish tezligini hisoblang."
@@ -212,7 +212,7 @@ export const foundationLessons: Lesson[] = [
     "module": "Arifmetika",
     "title": "Foiz nima?",
     "minutes": 15,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Foiz nima? mavzusini tushunish",
       "400 ning 25 foizini hisoblang."
@@ -287,7 +287,7 @@ export const foundationLessons: Lesson[] = [
     "module": "A1: Asosiy so‘zlar",
     "title": "I am, you are, he is",
     "minutes": 15,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "I am, you are, he is mavzusini tushunish",
       "O‘zingiz haqingizda uchta sodda gap tuzing."

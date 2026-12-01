@@ -1,5 +1,5 @@
 # IlmIzlab — Dars sifati
-Maqsad: IT, Avtoelektrika, Chip Tuning, Fizika, Matematika va English fanlarining har birida 150 ta mazmunli dars. Jami 900. Darajalar soni fan ehtiyojiga qarab taqsimlanadi.
+Maqsad — IT, Avtoelektrika, Chip Tuning, Fizika va Matematika fanlarida 100 tadan, English fanida 150 ta mazmunli dars. Jami 650. Darajalar soni fan ehtiyojiga qarab taqsimlanadi.
 ## Har bir dars
 - Aniq o‘quv maqsadlari, zarur oldingi bilimlar, batafsil nazariya.
 - Kamida bitta mavzuga mos tushuntirilgan misol va mustaqil topshiriq.
@@ -9,6 +9,6 @@ Maqsad: IT, Avtoelektrika, Chip Tuning, Fizika, Matematika va English fanlarinin
 - Avtomobil va ECU mavzularida xavfsiz virtual amaliyot, real ish ustoz nazoratida.
 - Video, majburiy kunlik vaqt va internetga bog‘liq kontent yo‘q.
 ## Tekshiruv
-Draft — ishlab chiqilmoqda. Reviewed — mazmun, hisoblar, tarjima, savollar, interaktiv bloklar va qurilmadagi ishlash tekshirilgan.
-Qisqa draftlar tayyor darslar hisobiga kiritilmaydi. Mavjud batch-a qisqa darslarini kengaytirish zarur.
-150 ta dars soni maqsad, sifat tekshiruvini almashtirmaydi.
+`draft` — mazmun tekshiruvi kutilmoqda. `reviewed` — mavjud mazmun, hisoblar, tarjima, savol-javoblar va mashq ma’lumotlari tekshirilgan. Qurilma sinovi ilovaga tegishli alohida tekshiruv.
+Fan sahifasidagi «To‘liq dars» belgisi uchun mazmun tekshiruvi, 10–15 ta izohli savol, ishlangan misol, vizual tushuntirish va mustaqil topshiriq kerak. `npm run content:audit -- --milestone` har bir fanda kamida 50 ta to‘liq dars borligini tekshiradi.
+Dars soni bilan birga mavzuni tushuntirish, mustaqil qo‘llash va keyinroq eslab qolish tekshiriladi.

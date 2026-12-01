@@ -2,6 +2,20 @@
 
 Each academy has four levels: Foundation, Applied, Advanced, Capstone. Module assessments and practical projects determine progression. Lesson counts follow content quality rather than arbitrary quotas.
 
+The current target is 100 lessons each for IT, automotive electronics, chip tuning, physics and mathematics, plus 150 English lessons, totaling 650.
+
+The current implementation milestone is at least 50 lessons per academy. Existing IT lessons remain in the core curriculum. This milestone preserves the final targets above.
+
+## English learning plan
+
+The current foundation section includes 50 lessons and drafts. Further lessons should build progressively through A2, B1 and B2 within the total 150-lesson target. Level placement needs review because lesson count alone does not establish a CEFR level. Learner proficiency is assessed through performance in reading, writing, listening and speaking.
+
+Each unit introduces vocabulary in context, explains grammar in Uzbek, includes a worked dialogue or reading, and asks the learner to produce their own sentences. Include retrieval practice in later units and an assessment after each module. Speaking tasks should have model responses and explicit self-check criteria. Listening tasks need local audio and transcripts before they can be considered implemented. Audio and pronunciation assessment remain pending.
+
+The personal-pronoun lesson now has expanded explanation, writing and speaking tasks, a diagram and ten explained questions. It retains its existing ID so saved progress stays associated with it.
+
+Cambridge gives approximate cumulative guided-study estimates of 180–200 hours to A2 and 500–600 hours to B2. Lesson count alone cannot establish a CEFR level. These estimates are guidance and depend on the learner and study conditions. [Cambridge English guided learning hours](https://support.cambridgeenglish.org/hc/en-gb/articles/202838506-Guided-learning-hours).
+
 | Academy | Foundation | Applied | Advanced | Capstone |
 |---|---|---|---|---|
 | IT | Computer basics, terminal, HTML/CSS, JS | TypeScript, React, mobile, APIs, SQL | DSA, networking, security, testing, system design, DevOps | Tested full-stack application |

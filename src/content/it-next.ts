@@ -7,7 +7,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "Scope",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Scope tushunchasini qo‘llash"
     ],
@@ -47,7 +47,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "Closure",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Closure tushunchasini qo‘llash"
     ],
@@ -87,7 +87,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "Array map",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Array map tushunchasini qo‘llash"
     ],
@@ -127,7 +127,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "Array filter",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Array filter tushunchasini qo‘llash"
     ],
@@ -167,7 +167,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "Array reduce",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Array reduce tushunchasini qo‘llash"
     ],
@@ -207,7 +207,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "Destructuring",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Destructuring tushunchasini qo‘llash"
     ],
@@ -247,7 +247,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "Spread",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Spread tushunchasini qo‘llash"
     ],
@@ -287,7 +287,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "Promise",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Promise tushunchasini qo‘llash"
     ],
@@ -327,7 +327,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "Async await",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Async await tushunchasini qo‘llash"
     ],
@@ -335,7 +335,7 @@ export const itNext: Lesson[] = [
       {
         "type": "text",
         "title": "Nazariya",
-        "body": "await Promise natijasini async funksiya ichida kutishga imkon beradi; butun JavaScript oqimini bloklamaydi."
+        "body": "await async funksiyaning davom etishini qiymat tayyor bo‘lguncha to‘xtatadi. JavaScript boshqa vazifalarni bajarishda davom etishi mumkin."
       },
       {
         "type": "example",
@@ -343,7 +343,7 @@ export const itNext: Lesson[] = [
         "steps": [
           "async funksiya nima qaytaradi?",
           "Promise",
-          "await Promise natijasini async funksiya ichida kutishga imkon beradi; butun JavaScript oqimini bloklamaydi."
+          "await async funksiyaning davom etishini qiymat tayyor bo‘lguncha to‘xtatadi. JavaScript boshqa vazifalarni bajarishda davom etishi mumkin."
         ]
       }
     ],
@@ -356,7 +356,7 @@ export const itNext: Lesson[] = [
           "Har doim string"
         ],
         "correct": 0,
-        "explanation": "await Promise natijasini async funksiya ichida kutishga imkon beradi; butun JavaScript oqimini bloklamaydi."
+        "explanation": "await async funksiyaning davom etishini qiymat tayyor bo‘lguncha to‘xtatadi. JavaScript boshqa vazifalarni bajarishda davom etishi mumkin."
       }
     ]
   },
@@ -367,7 +367,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "Try catch",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Try catch tushunchasini qo‘llash"
     ],
@@ -407,7 +407,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "JSON",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "JSON tushunchasini qo‘llash"
     ],
@@ -447,7 +447,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "React komponent",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "React komponent tushunchasini qo‘llash"
     ],
@@ -487,7 +487,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "React props",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "React props tushunchasini qo‘llash"
     ],
@@ -527,7 +527,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "React state",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "React state tushunchasini qo‘llash"
     ],
@@ -567,7 +567,7 @@ export const itNext: Lesson[] = [
     "module": "JavaScript va React",
     "title": "React effect",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "React effect tushunchasini qo‘llash"
     ],

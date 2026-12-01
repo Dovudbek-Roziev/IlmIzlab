@@ -6,7 +6,8 @@
   "scripts": {
     "start": "expo start",
     "android": "expo start --android",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "content:audit": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON content-audit.mjs"
   },
   "dependencies": {
     "@expo/vector-icons": "^15.0.2",

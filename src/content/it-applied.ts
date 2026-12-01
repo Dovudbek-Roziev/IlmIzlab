@@ -7,7 +7,7 @@ export const itApplied: Lesson[] = [
     "module": "TypeScript",
     "title": "TypeScript turlari",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "TypeScript turlari tushunchasini izohlash"
     ],
@@ -47,7 +47,7 @@ export const itApplied: Lesson[] = [
     "module": "TypeScript",
     "title": "Union types",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Union types tushunchasini izohlash"
     ],
@@ -62,7 +62,7 @@ export const itApplied: Lesson[] = [
         "title": "Misol va tahlil",
         "steps": [
           "string yoki number qanday yoziladi?",
-          "string OR number (vertikal chiziq bilan)",
+          "string | number",
           "Union qiymat bir nechta ruxsat etilgan turdan biri bo‘lishini bildiradi."
         ]
       }
@@ -73,7 +73,7 @@ export const itApplied: Lesson[] = [
         "choices": [
           "string & number",
           "boolean",
-          "string OR number (vertikal chiziq bilan)"
+          "string | number"
         ],
         "correct": 2,
         "explanation": "Union qiymat bir nechta ruxsat etilgan turdan biri bo‘lishini bildiradi."
@@ -87,7 +87,7 @@ export const itApplied: Lesson[] = [
     "module": "TypeScript",
     "title": "Interface",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Interface tushunchasini izohlash"
     ],
@@ -101,7 +101,7 @@ export const itApplied: Lesson[] = [
         "type": "example",
         "title": "Misol va tahlil",
         "steps": [
-          "Interface nimani tekshiradi?",
+          "TypeScript interface yordamida nimani tekshiradi?",
           "Xossalar tuzilishini",
           "Interface obyektning kutilgan tuzilishini tasvirlaydi."
         ]
@@ -109,7 +109,7 @@ export const itApplied: Lesson[] = [
     ],
     "quiz": [
       {
-        "question": "Interface nimani tekshiradi?",
+        "question": "TypeScript interface yordamida nimani tekshiradi?",
         "choices": [
           "Internet tezligini",
           "Disk hajmini",
@@ -127,7 +127,7 @@ export const itApplied: Lesson[] = [
     "module": "TypeScript",
     "title": "Generics",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Generics tushunchasini izohlash"
     ],
@@ -167,7 +167,7 @@ export const itApplied: Lesson[] = [
     "module": "React Native",
     "title": "React Native View",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "React Native View tushunchasini izohlash"
     ],
@@ -207,7 +207,7 @@ export const itApplied: Lesson[] = [
     "module": "React Native",
     "title": "React Native Text",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "React Native Text tushunchasini izohlash"
     ],
@@ -247,7 +247,7 @@ export const itApplied: Lesson[] = [
     "module": "React Native",
     "title": "FlatList",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "FlatList tushunchasini izohlash"
     ],
@@ -287,7 +287,7 @@ export const itApplied: Lesson[] = [
     "module": "React Native",
     "title": "TextInput",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "TextInput tushunchasini izohlash"
     ],
@@ -327,7 +327,7 @@ export const itApplied: Lesson[] = [
     "module": "React Native",
     "title": "Navigation",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Navigation tushunchasini izohlash"
     ],
@@ -367,7 +367,7 @@ export const itApplied: Lesson[] = [
     "module": "Backend",
     "title": "HTTP",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "HTTP tushunchasini izohlash"
     ],
@@ -407,7 +407,7 @@ export const itApplied: Lesson[] = [
     "module": "Backend",
     "title": "REST API",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "REST API tushunchasini izohlash"
     ],
@@ -447,7 +447,7 @@ export const itApplied: Lesson[] = [
     "module": "Backend",
     "title": "Express routing",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Express routing tushunchasini izohlash"
     ],
@@ -487,7 +487,7 @@ export const itApplied: Lesson[] = [
     "module": "Backend",
     "title": "Middleware",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Middleware tushunchasini izohlash"
     ],
@@ -527,7 +527,7 @@ export const itApplied: Lesson[] = [
     "module": "Backend",
     "title": "SQL SELECT",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "SQL SELECT tushunchasini izohlash"
     ],
@@ -567,7 +567,7 @@ export const itApplied: Lesson[] = [
     "module": "Backend",
     "title": "SQL parametrlar",
     "minutes": 12,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "SQL parametrlar tushunchasini izohlash"
     ],

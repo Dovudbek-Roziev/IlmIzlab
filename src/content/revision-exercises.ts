@@ -8,7 +8,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Algebra",
     "title": "Algebra: mustahkamlash 1",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -26,7 +26,7 @@ export const revisionExercises: Lesson[] = [
         "answer": 4,
         "tolerance": 0.001,
         "hint": "x = b − a",
-        "explanation": "Natija: 4 "
+        "explanation": "6 − 2 = 4. Tekshirish: 4 + 2 = 6."
       }
     ],
     "quiz": [
@@ -38,7 +38,7 @@ export const revisionExercises: Lesson[] = [
           "6"
         ],
         "correct": 0,
-        "explanation": "x = b − a"
+        "explanation": "6 − 2 = 4. Tekshirish: 4 + 2 = 6."
       }
     ]
   },
@@ -49,7 +49,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Algebra",
     "title": "Algebra: mustahkamlash 2",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -67,7 +67,7 @@ export const revisionExercises: Lesson[] = [
         "answer": 6,
         "tolerance": 0.001,
         "hint": "x = b − a",
-        "explanation": "Natija: 6 "
+        "explanation": "9 − 3 = 6. Tekshirish: 6 + 3 = 9."
       }
     ],
     "quiz": [
@@ -79,7 +79,7 @@ export const revisionExercises: Lesson[] = [
           "8"
         ],
         "correct": 0,
-        "explanation": "x = b − a"
+        "explanation": "9 − 3 = 6. Tekshirish: 6 + 3 = 9."
       }
     ]
   },
@@ -90,7 +90,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Algebra",
     "title": "Algebra: mustahkamlash 3",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -108,7 +108,7 @@ export const revisionExercises: Lesson[] = [
         "answer": 8,
         "tolerance": 0.001,
         "hint": "x = b − a",
-        "explanation": "Natija: 8 "
+        "explanation": "12 − 4 = 8. Tekshirish: 8 + 4 = 12."
       }
     ],
     "quiz": [
@@ -120,7 +120,7 @@ export const revisionExercises: Lesson[] = [
           "10"
         ],
         "correct": 0,
-        "explanation": "x = b − a"
+        "explanation": "12 − 4 = 8. Tekshirish: 8 + 4 = 12."
       }
     ]
   },
@@ -131,7 +131,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Algebra",
     "title": "Algebra: mustahkamlash 4",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -149,7 +149,7 @@ export const revisionExercises: Lesson[] = [
         "answer": 10,
         "tolerance": 0.001,
         "hint": "x = b − a",
-        "explanation": "Natija: 10 "
+        "explanation": "15 − 5 = 10. Tekshirish: 10 + 5 = 15."
       }
     ],
     "quiz": [
@@ -161,7 +161,7 @@ export const revisionExercises: Lesson[] = [
           "12"
         ],
         "correct": 0,
-        "explanation": "x = b − a"
+        "explanation": "15 − 5 = 10. Tekshirish: 10 + 5 = 15."
       }
     ]
   },
@@ -172,7 +172,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Algebra",
     "title": "Algebra: mustahkamlash 5",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -190,7 +190,7 @@ export const revisionExercises: Lesson[] = [
         "answer": 12,
         "tolerance": 0.001,
         "hint": "x = b − a",
-        "explanation": "Natija: 12 "
+        "explanation": "18 − 6 = 12. Tekshirish: 12 + 6 = 18."
       }
     ],
     "quiz": [
@@ -202,7 +202,7 @@ export const revisionExercises: Lesson[] = [
           "14"
         ],
         "correct": 0,
-        "explanation": "x = b − a"
+        "explanation": "18 − 6 = 12. Tekshirish: 12 + 6 = 18."
       }
     ]
   },
@@ -213,7 +213,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Mexanika",
     "title": "Mexanika: mustahkamlash 1",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -226,24 +226,24 @@ export const revisionExercises: Lesson[] = [
       {
         "type": "practice",
         "title": "Mashq",
-        "question": "Tezlik 2 m/s, vaqt 6 s. Masofa?",
+        "question": "O‘zgarmas tezlik 2 m/s, vaqt 6 s. Masofa?",
         "unit": "m",
         "answer": 12,
         "tolerance": 0.001,
         "hint": "s = vt",
-        "explanation": "Natija: 12 m"
+        "explanation": "2 × 6 = 12 m."
       }
     ],
     "quiz": [
       {
-        "question": "Tezlik 2 m/s, vaqt 6 s. Masofa?",
+        "question": "O‘zgarmas tezlik 2 m/s, vaqt 6 s. Masofa?",
         "choices": [
           "12",
           "13",
           "14"
         ],
         "correct": 0,
-        "explanation": "s = vt"
+        "explanation": "2 × 6 = 12 m."
       }
     ]
   },
@@ -254,7 +254,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Mexanika",
     "title": "Mexanika: mustahkamlash 2",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -267,24 +267,24 @@ export const revisionExercises: Lesson[] = [
       {
         "type": "practice",
         "title": "Mashq",
-        "question": "Tezlik 3 m/s, vaqt 9 s. Masofa?",
+        "question": "O‘zgarmas tezlik 3 m/s, vaqt 9 s. Masofa?",
         "unit": "m",
         "answer": 27,
         "tolerance": 0.001,
         "hint": "s = vt",
-        "explanation": "Natija: 27 m"
+        "explanation": "3 × 9 = 27 m."
       }
     ],
     "quiz": [
       {
-        "question": "Tezlik 3 m/s, vaqt 9 s. Masofa?",
+        "question": "O‘zgarmas tezlik 3 m/s, vaqt 9 s. Masofa?",
         "choices": [
           "27",
           "28",
           "29"
         ],
         "correct": 0,
-        "explanation": "s = vt"
+        "explanation": "3 × 9 = 27 m."
       }
     ]
   },
@@ -295,7 +295,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Mexanika",
     "title": "Mexanika: mustahkamlash 3",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -308,24 +308,24 @@ export const revisionExercises: Lesson[] = [
       {
         "type": "practice",
         "title": "Mashq",
-        "question": "Tezlik 4 m/s, vaqt 12 s. Masofa?",
+        "question": "O‘zgarmas tezlik 4 m/s, vaqt 12 s. Masofa?",
         "unit": "m",
         "answer": 48,
         "tolerance": 0.001,
         "hint": "s = vt",
-        "explanation": "Natija: 48 m"
+        "explanation": "4 × 12 = 48 m."
       }
     ],
     "quiz": [
       {
-        "question": "Tezlik 4 m/s, vaqt 12 s. Masofa?",
+        "question": "O‘zgarmas tezlik 4 m/s, vaqt 12 s. Masofa?",
         "choices": [
           "48",
           "49",
           "50"
         ],
         "correct": 0,
-        "explanation": "s = vt"
+        "explanation": "4 × 12 = 48 m."
       }
     ]
   },
@@ -336,7 +336,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Mexanika",
     "title": "Mexanika: mustahkamlash 4",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -349,24 +349,24 @@ export const revisionExercises: Lesson[] = [
       {
         "type": "practice",
         "title": "Mashq",
-        "question": "Tezlik 5 m/s, vaqt 15 s. Masofa?",
+        "question": "O‘zgarmas tezlik 5 m/s, vaqt 15 s. Masofa?",
         "unit": "m",
         "answer": 75,
         "tolerance": 0.001,
         "hint": "s = vt",
-        "explanation": "Natija: 75 m"
+        "explanation": "5 × 15 = 75 m."
       }
     ],
     "quiz": [
       {
-        "question": "Tezlik 5 m/s, vaqt 15 s. Masofa?",
+        "question": "O‘zgarmas tezlik 5 m/s, vaqt 15 s. Masofa?",
         "choices": [
           "75",
           "76",
           "77"
         ],
         "correct": 0,
-        "explanation": "s = vt"
+        "explanation": "5 × 15 = 75 m."
       }
     ]
   },
@@ -377,7 +377,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Mexanika",
     "title": "Mexanika: mustahkamlash 5",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -390,24 +390,24 @@ export const revisionExercises: Lesson[] = [
       {
         "type": "practice",
         "title": "Mashq",
-        "question": "Tezlik 6 m/s, vaqt 18 s. Masofa?",
+        "question": "O‘zgarmas tezlik 6 m/s, vaqt 18 s. Masofa?",
         "unit": "m",
         "answer": 108,
         "tolerance": 0.001,
         "hint": "s = vt",
-        "explanation": "Natija: 108 m"
+        "explanation": "6 × 18 = 108 m."
       }
     ],
     "quiz": [
       {
-        "question": "Tezlik 6 m/s, vaqt 18 s. Masofa?",
+        "question": "O‘zgarmas tezlik 6 m/s, vaqt 18 s. Masofa?",
         "choices": [
           "108",
           "109",
           "110"
         ],
         "correct": 0,
-        "explanation": "s = vt"
+        "explanation": "6 × 18 = 108 m."
       }
     ]
   },
@@ -418,7 +418,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Elektr hisoblari",
     "title": "Elektr hisoblari: mustahkamlash 1",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -436,7 +436,7 @@ export const revisionExercises: Lesson[] = [
         "answer": 12,
         "tolerance": 0.001,
         "hint": "P = UI",
-        "explanation": "Natija: 12 W"
+        "explanation": "2 × 6 = 12 W."
       }
     ],
     "quiz": [
@@ -448,7 +448,7 @@ export const revisionExercises: Lesson[] = [
           "14"
         ],
         "correct": 0,
-        "explanation": "P = UI"
+        "explanation": "2 × 6 = 12 W."
       }
     ]
   },
@@ -459,7 +459,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Elektr hisoblari",
     "title": "Elektr hisoblari: mustahkamlash 2",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -477,7 +477,7 @@ export const revisionExercises: Lesson[] = [
         "answer": 27,
         "tolerance": 0.001,
         "hint": "P = UI",
-        "explanation": "Natija: 27 W"
+        "explanation": "3 × 9 = 27 W."
       }
     ],
     "quiz": [
@@ -489,7 +489,7 @@ export const revisionExercises: Lesson[] = [
           "29"
         ],
         "correct": 0,
-        "explanation": "P = UI"
+        "explanation": "3 × 9 = 27 W."
       }
     ]
   },
@@ -500,7 +500,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Elektr hisoblari",
     "title": "Elektr hisoblari: mustahkamlash 3",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -518,7 +518,7 @@ export const revisionExercises: Lesson[] = [
         "answer": 48,
         "tolerance": 0.001,
         "hint": "P = UI",
-        "explanation": "Natija: 48 W"
+        "explanation": "4 × 12 = 48 W."
       }
     ],
     "quiz": [
@@ -530,7 +530,7 @@ export const revisionExercises: Lesson[] = [
           "50"
         ],
         "correct": 0,
-        "explanation": "P = UI"
+        "explanation": "4 × 12 = 48 W."
       }
     ]
   },
@@ -541,7 +541,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Elektr hisoblari",
     "title": "Elektr hisoblari: mustahkamlash 4",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -559,7 +559,7 @@ export const revisionExercises: Lesson[] = [
         "answer": 75,
         "tolerance": 0.001,
         "hint": "P = UI",
-        "explanation": "Natija: 75 W"
+        "explanation": "5 × 15 = 75 W."
       }
     ],
     "quiz": [
@@ -571,7 +571,7 @@ export const revisionExercises: Lesson[] = [
           "77"
         ],
         "correct": 0,
-        "explanation": "P = UI"
+        "explanation": "5 × 15 = 75 W."
       }
     ]
   },
@@ -582,7 +582,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Elektr hisoblari",
     "title": "Elektr hisoblari: mustahkamlash 5",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -600,7 +600,7 @@ export const revisionExercises: Lesson[] = [
         "answer": 108,
         "tolerance": 0.001,
         "hint": "P = UI",
-        "explanation": "Natija: 108 W"
+        "explanation": "6 × 18 = 108 W."
       }
     ],
     "quiz": [
@@ -612,7 +612,7 @@ export const revisionExercises: Lesson[] = [
           "110"
         ],
         "correct": 0,
-        "explanation": "P = UI"
+        "explanation": "6 × 18 = 108 W."
       }
     ]
   },
@@ -623,7 +623,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Virtual log tahlili",
     "title": "Virtual log tahlili: mustahkamlash 1",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -631,29 +631,29 @@ export const revisionExercises: Lesson[] = [
       {
         "type": "formula",
         "expression": "f = N/t",
-        "explanation": "Berilgan qiymatlarni formulaga qo‘ying."
+        "explanation": "N — oynadagi namunalar soni, t — kuzatuv oynasining sekunddagi to‘liq davomiyligi."
       },
       {
         "type": "practice",
         "title": "Mashq",
-        "question": "Virtual log: 2 namuna, 6 sekund. Chastota?",
+        "question": "3 ta namuna 6 s davom etgan to‘liq kuzatuv oynasida qayd etildi. O‘rtacha namuna olish tezligi qancha?",
         "unit": "Hz",
-        "answer": 0.3333333333333333,
+        "answer": 0.5,
         "tolerance": 0.001,
         "hint": "f = N/t",
-        "explanation": "Natija: 0.3333333333333333 Hz"
+        "explanation": "3 / 6 = 0.5 Hz. Bu hisob to‘liq kuzatuv oynasiga tegishli."
       }
     ],
     "quiz": [
       {
-        "question": "Virtual log: 2 namuna, 6 sekund. Chastota?",
+        "question": "3 ta namuna 6 s davom etgan to‘liq kuzatuv oynasida qayd etildi. O‘rtacha namuna olish tezligi qancha?",
         "choices": [
-          "0.3333333333333333",
-          "1.3333333333333333",
-          "2.3333333333333335"
+          "0.5",
+          "2",
+          "0.2"
         ],
         "correct": 0,
-        "explanation": "f = N/t"
+        "explanation": "3 / 6 = 0.5 Hz. Bu hisob to‘liq kuzatuv oynasiga tegishli."
       }
     ]
   },
@@ -664,7 +664,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Virtual log tahlili",
     "title": "Virtual log tahlili: mustahkamlash 2",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -672,29 +672,29 @@ export const revisionExercises: Lesson[] = [
       {
         "type": "formula",
         "expression": "f = N/t",
-        "explanation": "Berilgan qiymatlarni formulaga qo‘ying."
+        "explanation": "N — oynadagi namunalar soni, t — kuzatuv oynasining sekunddagi to‘liq davomiyligi."
       },
       {
         "type": "practice",
         "title": "Mashq",
-        "question": "Virtual log: 3 namuna, 9 sekund. Chastota?",
+        "question": "12 ta namuna 6 s davom etgan to‘liq kuzatuv oynasida qayd etildi. O‘rtacha namuna olish tezligi qancha?",
         "unit": "Hz",
-        "answer": 0.3333333333333333,
+        "answer": 2,
         "tolerance": 0.001,
         "hint": "f = N/t",
-        "explanation": "Natija: 0.3333333333333333 Hz"
+        "explanation": "12 / 6 = 2 Hz. Bu hisob to‘liq kuzatuv oynasiga tegishli."
       }
     ],
     "quiz": [
       {
-        "question": "Virtual log: 3 namuna, 9 sekund. Chastota?",
+        "question": "12 ta namuna 6 s davom etgan to‘liq kuzatuv oynasida qayd etildi. O‘rtacha namuna olish tezligi qancha?",
         "choices": [
-          "0.3333333333333333",
-          "1.3333333333333333",
-          "2.3333333333333335"
+          "0.5",
+          "2",
+          "6"
         ],
-        "correct": 0,
-        "explanation": "f = N/t"
+        "correct": 1,
+        "explanation": "12 / 6 = 2 Hz. Bu hisob to‘liq kuzatuv oynasiga tegishli."
       }
     ]
   },
@@ -705,7 +705,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Virtual log tahlili",
     "title": "Virtual log tahlili: mustahkamlash 3",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -713,29 +713,29 @@ export const revisionExercises: Lesson[] = [
       {
         "type": "formula",
         "expression": "f = N/t",
-        "explanation": "Berilgan qiymatlarni formulaga qo‘ying."
+        "explanation": "N — oynadagi namunalar soni, t — kuzatuv oynasining sekunddagi to‘liq davomiyligi."
       },
       {
         "type": "practice",
         "title": "Mashq",
-        "question": "Virtual log: 4 namuna, 12 sekund. Chastota?",
+        "question": "15 ta namuna 5 s davom etgan to‘liq kuzatuv oynasida qayd etildi. O‘rtacha namuna olish tezligi qancha?",
         "unit": "Hz",
-        "answer": 0.3333333333333333,
+        "answer": 3,
         "tolerance": 0.001,
         "hint": "f = N/t",
-        "explanation": "Natija: 0.3333333333333333 Hz"
+        "explanation": "15 / 5 = 3 Hz. Bu hisob to‘liq kuzatuv oynasiga tegishli."
       }
     ],
     "quiz": [
       {
-        "question": "Virtual log: 4 namuna, 12 sekund. Chastota?",
+        "question": "15 ta namuna 5 s davom etgan to‘liq kuzatuv oynasida qayd etildi. O‘rtacha namuna olish tezligi qancha?",
         "choices": [
-          "0.3333333333333333",
-          "1.3333333333333333",
-          "2.3333333333333335"
+          "0.333333",
+          "15",
+          "3"
         ],
-        "correct": 0,
-        "explanation": "f = N/t"
+        "correct": 2,
+        "explanation": "15 / 5 = 3 Hz. Bu hisob to‘liq kuzatuv oynasiga tegishli."
       }
     ]
   },
@@ -746,7 +746,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Virtual log tahlili",
     "title": "Virtual log tahlili: mustahkamlash 4",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -754,29 +754,29 @@ export const revisionExercises: Lesson[] = [
       {
         "type": "formula",
         "expression": "f = N/t",
-        "explanation": "Berilgan qiymatlarni formulaga qo‘ying."
+        "explanation": "N — oynadagi namunalar soni, t — kuzatuv oynasining sekunddagi to‘liq davomiyligi."
       },
       {
         "type": "practice",
         "title": "Mashq",
-        "question": "Virtual log: 5 namuna, 15 sekund. Chastota?",
+        "question": "10 ta namuna 4 s davom etgan to‘liq kuzatuv oynasida qayd etildi. O‘rtacha namuna olish tezligi qancha?",
         "unit": "Hz",
-        "answer": 0.3333333333333333,
+        "answer": 2.5,
         "tolerance": 0.001,
         "hint": "f = N/t",
-        "explanation": "Natija: 0.3333333333333333 Hz"
+        "explanation": "10 / 4 = 2.5 Hz. Bu hisob to‘liq kuzatuv oynasiga tegishli."
       }
     ],
     "quiz": [
       {
-        "question": "Virtual log: 5 namuna, 15 sekund. Chastota?",
+        "question": "10 ta namuna 4 s davom etgan to‘liq kuzatuv oynasida qayd etildi. O‘rtacha namuna olish tezligi qancha?",
         "choices": [
-          "0.3333333333333333",
-          "1.3333333333333333",
-          "2.3333333333333335"
+          "2.5",
+          "0.4",
+          "6"
         ],
         "correct": 0,
-        "explanation": "f = N/t"
+        "explanation": "10 / 4 = 2.5 Hz. Bu hisob to‘liq kuzatuv oynasiga tegishli."
       }
     ]
   },
@@ -787,7 +787,7 @@ export const revisionExercises: Lesson[] = [
     "module": "Virtual log tahlili",
     "title": "Virtual log tahlili: mustahkamlash 5",
     "minutes": 5,
-    "review": "draft",
+    "review": "reviewed",
     "objectives": [
       "Formulani mustaqil qo‘llash"
     ],
@@ -795,29 +795,29 @@ export const revisionExercises: Lesson[] = [
       {
         "type": "formula",
         "expression": "f = N/t",
-        "explanation": "Berilgan qiymatlarni formulaga qo‘ying."
+        "explanation": "N — oynadagi namunalar soni, t — kuzatuv oynasining sekunddagi to‘liq davomiyligi."
       },
       {
         "type": "practice",
         "title": "Mashq",
-        "question": "Virtual log: 6 namuna, 18 sekund. Chastota?",
+        "question": "30 ta namuna 10 s davom etgan to‘liq kuzatuv oynasida qayd etildi. O‘rtacha namuna olish tezligi qancha?",
         "unit": "Hz",
-        "answer": 0.3333333333333333,
+        "answer": 3,
         "tolerance": 0.001,
         "hint": "f = N/t",
-        "explanation": "Natija: 0.3333333333333333 Hz"
+        "explanation": "30 / 10 = 3 Hz. Bu hisob to‘liq kuzatuv oynasiga tegishli."
       }
     ],
     "quiz": [
       {
-        "question": "Virtual log: 6 namuna, 18 sekund. Chastota?",
+        "question": "30 ta namuna 10 s davom etgan to‘liq kuzatuv oynasida qayd etildi. O‘rtacha namuna olish tezligi qancha?",
         "choices": [
-          "0.3333333333333333",
-          "1.3333333333333333",
-          "2.3333333333333335"
+          "0.333333",
+          "3",
+          "20"
         ],
-        "correct": 0,
-        "explanation": "f = N/t"
+        "correct": 1,
+        "explanation": "30 / 10 = 3 Hz. Bu hisob to‘liq kuzatuv oynasiga tegishli."
       }
     ]
   }

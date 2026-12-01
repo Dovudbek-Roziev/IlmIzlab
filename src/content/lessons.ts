@@ -12,9 +12,34 @@ import { ecuFirst30 } from './first30-ecu';
 import { physicsFirst30 } from './first30-physics';
 import { mathFirst30 } from './first30-math';
 import { englishFirst30 } from './first30-english';
+import { englishPronouns } from './english-pronouns';
+import { englishBasics } from './english-basics';
+import { englishCommunication } from './english-communication';
+import { englishEveryday } from './english-everyday';
+import { englishSituations } from './english-situations';
+import { englishPersonalLife } from './english-personal-life';
+import { englishTravelWriting } from './english-travel-writing';
+import { mathMeasurement } from './math-measurement';
+import { mathAlgebra } from './math-algebra';
+import { mathGeometry } from './math-geometry';
+import { mathData } from './math-data';
+import { expandMathLesson } from './math-foundation-expanded';
+import { physicsElectricity } from './physics-electricity';
+import { ecuSignalQuality } from './ecu-signal-quality';
+import { autoCircuitDiagnostics } from './auto-circuit-diagnostics';
+import { javascriptDetails } from './it-javascript-details';
+import { arrayQueries } from './it-array-queries';
+import { physicsApplied } from './physics-applied';
+import { autoElectricalModels } from './auto-electrical-models';
+import { ecuDataAnalysis } from './ecu-data-analysis';
+import { foundationRevisions } from './foundation-revisions';
 import { itNext } from './it-next';
-export const lessons: Lesson[] = [...itNext, ...itFirst30,...autoFirst30,...ecuFirst30,...physicsFirst30,...mathFirst30,...englishFirst30, ...batchB, ...ecuDiagnostics, ...autoPowerLessons, ...batchA, meterLesson, computerLesson, ...foundationLessons.filter(l=>l.id!==computerLesson.id), {
- id:'auto-ohm-01',subject:'auto',level:1,module:'Elektr asoslari',title:'Om qonuni',minutes:15,review:'draft',
+import { itApplied } from './it-applied';
+import { unknownInputLesson } from './it-unknown';
+import { revisionExercises } from './revision-exercises';
+
+const lessonCatalog: Lesson[] = [...itNext, ...itApplied, unknownInputLesson, ...itFirst30,...autoFirst30,...ecuFirst30,...physicsFirst30,...mathFirst30,...englishFirst30, ...batchB, ...ecuDiagnostics, ...autoPowerLessons, ...batchA, meterLesson, computerLesson, ...foundationLessons.filter(l=>l.id!==computerLesson.id), {
+ id:'auto-ohm-01',subject:'auto',level:1,module:'Elektr asoslari',title:'Om qonuni',minutes:15,review:'reviewed',
  objectives:['Kuchlanish, tok va qarshilikni farqlash','Om qonuni bilan tokni hisoblash'],
  blocks:[
  {type:'text',title:'Elektr zanjiri',body:'Kuchlanish elektr zaryadlarini harakatga keltiruvchi potensiallar farqidir. Tok — vaqt birligida o‘tgan zaryad. Qarshilik tokka qarshilik ko‘rsatadi.'},
@@ -29,3 +54,26 @@ export const lessons: Lesson[] = [...itNext, ...itFirst30,...autoFirst30,...ecuF
  ],
  quiz:[{question:'12 V va 4 Ω bo‘lsa, tok qancha?',choices:['48 A','3 A','0.33 A'],correct:1,explanation:'I = 12 / 4 = 3 A.'},{question:'Kuchlanish o‘zgarmasa, qarshilik ikki baravar oshganda tok nima qiladi?',choices:['Ikki baravar kamayadi','Ikki baravar oshadi','O‘zgarmaydi'],correct:0,explanation:'I = U / R, shuning uchun tok qarshilikka teskari proporsional.'}]
 }];
+
+const revisionsById = new Map([englishPronouns, ...englishBasics, ...foundationRevisions].map(lesson => [lesson.id, lesson]));
+export const curriculumLessons = [
+ ...lessonCatalog.map(lesson => revisionsById.get(lesson.id) ?? expandMathLesson(lesson)),
+ ...englishCommunication,
+ ...englishEveryday,
+ ...englishSituations,
+ ...englishPersonalLife,
+ ...englishTravelWriting,
+ ...mathMeasurement,
+ ...mathAlgebra,
+ ...mathGeometry,
+ ...mathData,
+ ...physicsElectricity,
+ ...ecuSignalQuality,
+ ...autoCircuitDiagnostics,
+ ...javascriptDetails,
+ ...arrayQueries,
+ ...physicsApplied,
+ ...autoElectricalModels,
+ ...ecuDataAnalysis,
+];
+export const lessons = [...curriculumLessons, ...revisionExercises];
