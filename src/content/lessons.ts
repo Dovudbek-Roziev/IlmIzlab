@@ -3,7 +3,8 @@ import { foundationLessons } from './foundation';
 import { computerLesson } from './computer';
 import { meterLesson } from './meter';
 import { batchA } from './batch-a';
-export const lessons: Lesson[] = [...batchA, meterLesson, computerLesson, ...foundationLessons.filter(l=>l.id!==computerLesson.id), {
+import { autoPowerLessons } from './auto-power';
+export const lessons: Lesson[] = [...autoPowerLessons, ...batchA, meterLesson, computerLesson, ...foundationLessons.filter(l=>l.id!==computerLesson.id), {
  id:'auto-ohm-01',subject:'auto',level:1,module:'Elektr asoslari',title:'Om qonuni',minutes:15,review:'draft',
  objectives:['Kuchlanish, tok va qarshilikni farqlash','Om qonuni bilan tokni hisoblash'],
  blocks:[
