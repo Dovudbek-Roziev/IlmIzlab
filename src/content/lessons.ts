@@ -5,7 +5,8 @@ import { meterLesson } from './meter';
 import { batchA } from './batch-a';
 import { autoPowerLessons } from './auto-power';
 import { ecuDiagnostics } from './ecu-diagnostics';
-export const lessons: Lesson[] = [...ecuDiagnostics, ...autoPowerLessons, ...batchA, meterLesson, computerLesson, ...foundationLessons.filter(l=>l.id!==computerLesson.id), {
+import { batchB } from './batch-b';
+export const lessons: Lesson[] = [...batchB, ...ecuDiagnostics, ...autoPowerLessons, ...batchA, meterLesson, computerLesson, ...foundationLessons.filter(l=>l.id!==computerLesson.id), {
  id:'auto-ohm-01',subject:'auto',level:1,module:'Elektr asoslari',title:'Om qonuni',minutes:15,review:'draft',
  objectives:['Kuchlanish, tok va qarshilikni farqlash','Om qonuni bilan tokni hisoblash'],
  blocks:[
