@@ -19,6 +19,11 @@ import { englishEveryday } from './english-everyday';
 import { englishSituations } from './english-situations';
 import { englishPersonalLife } from './english-personal-life';
 import { englishTravelWriting } from './english-travel-writing';
+import { expandEnglishLesson } from './english-foundation-expanded';
+import { expandPhysicsLesson } from './physics-foundation-expanded';
+import { expandAutoLesson } from './auto-foundation-expanded';
+import { expandEcuLesson } from './ecu-foundation-expanded';
+import { expandItLesson } from './it-foundation-expanded';
 import { mathMeasurement } from './math-measurement';
 import { mathAlgebra } from './math-algebra';
 import { mathGeometry } from './math-geometry';
@@ -56,8 +61,16 @@ const lessonCatalog: Lesson[] = [...itNext, ...itApplied, unknownInputLesson, ..
 }];
 
 const revisionsById = new Map([englishPronouns, ...englishBasics, ...foundationRevisions].map(lesson => [lesson.id, lesson]));
+const foundationExpansions = {
+ it: expandItLesson,
+ auto: expandAutoLesson,
+ ecu: expandEcuLesson,
+ physics: expandPhysicsLesson,
+ math: expandMathLesson,
+ english: expandEnglishLesson,
+};
 export const curriculumLessons = [
- ...lessonCatalog.map(lesson => revisionsById.get(lesson.id) ?? expandMathLesson(lesson)),
+ ...lessonCatalog.map(lesson => revisionsById.get(lesson.id) ?? foundationExpansions[lesson.subject](lesson)),
  ...englishCommunication,
  ...englishEveryday,
  ...englishSituations,
