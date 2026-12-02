@@ -6,13 +6,13 @@ Ilovada mahalliy profil, fanlar bo‘yicha o‘quv yo‘li, dars va mashq qidiru
 
 | Fan | Yakuniy maqsad | Dasturga ulangan | Mazmuni tekshirilgan | To‘liq dars | Yangi mavzu kerak |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| IT | 100 | 70 | 70 | 50 | 30 |
-| Avtoelektrika | 100 | 50 | 50 | 50 | 50 |
-| Chip Tuning | 100 | 50 | 50 | 50 | 50 |
-| Fizika | 100 | 50 | 50 | 50 | 50 |
-| Matematika | 100 | 50 | 50 | 50 | 50 |
-| Ingliz tili | 150 | 50 | 50 | 50 | 100 |
-| Jami | 650 | 320 | 320 | 300 | 330 |
+| IT | 100 | 100 | 100 | 100 | 0 |
+| Avtoelektrika | 100 | 100 | 100 | 100 | 0 |
+| Chip Tuning | 100 | 100 | 100 | 100 | 0 |
+| Fizika | 100 | 100 | 100 | 100 | 0 |
+| Matematika | 100 | 100 | 100 | 100 | 0 |
+| Ingliz tili | 150 | 150 | 150 | 150 | 0 |
+| Jami | 650 | 650 | 650 | 650 | 0 |
 
 Ilovadagi 20 ta qo‘shimcha mustahkamlash mashqining mazmuni ham tekshirildi. `reviewed` dars mazmuni tekshiruvdan o‘tganini bildiradi.
 
@@ -31,6 +31,6 @@ English’dagi Personal pronouns, Object pronouns, This and that, These and thos
 
 ## Har fanda kamida 50 ta dars bosqichi
 
-Olti fanning har birida 50 ta to‘liq dars bor. Ushbu 300 ta darsda ishlangan misol, mustaqil topshiriq, chizma yoki simulyatsiya hamda 10–15 ta izohli test savoli mavjud. Katalogda IT bo‘yicha mazmuni tekshirilgan yana 20 ta qisqa dars bor. Ular keyingi bosqichda kengaytiriladi.
+Ingliz tilida 150 ta, qolgan besh fanda 100 tadan to‘liq dars bor. Jami 650 ta asosiy darsda ishlangan misol, mustaqil topshiriq, chizma yoki simulyatsiya hamda 10–15 ta izohli test savoli mavjud.
 
 English uchun 19 ta yangi kundalik muloqot va yozish darsi qo‘shildi. Matematikaga o‘lchovlar, kasrlar, algebra, geometriya, statistika va ehtimollikdan 20 ta yangi dars qo‘shildi. Har yangi darsda o‘ntadan izohli savol, ishlangan misol, vizual tushuntirish va mustaqil topshiriq bor.

@@ -8,10 +8,19 @@
     "userInterfaceStyle": "dark",
     "plugins": [
       "expo-router",
-      "expo-sqlite"
+      "expo-sqlite",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/brand/logo.png",
+          "imageWidth": 160,
+          "backgroundColor": "#243740"
+        }
+      ]
     ],
     "android": {
       "package": "com.dovudbek.ilmizlab"
-    }
+    },
+    "icon": "./assets/brand/logo.png"
   }
 }

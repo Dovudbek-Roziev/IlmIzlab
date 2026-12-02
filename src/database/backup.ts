@@ -10,7 +10,9 @@ export async function exportBackup(){
  const db=await prepare();
  const data:Record<string,Row[]>={};
  await db.withExclusiveTransactionAsync(async tx=>{for(const t of tables)data[t]=await tx.getAllAsync<Row>('SELECT * FROM '+t)});
- return JSON.stringify({format:'ilmizlab',version:1,exportedAt:Date.now(),data});
+ const raw=JSON.stringify({format:'ilmizlab',version:1,exportedAt:Date.now(),data});
+ validateBackup(raw);
+ return raw;
 }
 const str=(v:unknown,max=10000):v is string=>typeof v==='string'&&v.length<=max;
 const int=(v:unknown,min=0):v is number=>typeof v==='number'&&Number.isSafeInteger(v)&&v>=min;
@@ -24,11 +26,14 @@ function valid(i:number,r:Row){
 }
 export function validateBackup(raw:string):Record<string,Row[]>{
  if(raw.length>10000000)throw new Error('Fayl juda katta');
- const b=JSON.parse(raw);
+ let b;
+ try{b=JSON.parse(raw)}catch{throw new Error('Backup fayli yaroqli JSON emas');}
  if(b?.format!=='ilmizlab'||b.version!==1||!b.data)throw new Error('Backup formati mos emas');
  for(let i=0;i<tables.length;i++){
  const rows=b.data[tables[i]];
  if(!Array.isArray(rows)||rows.length>100000||!rows.every(r=>r&&typeof r==='object'&&valid(i,r)))throw new Error('Backup ma’lumotlari noto‘g‘ri');
+ const primaryKey=columns[i][0];
+ if(new Set(rows.map(row=>row[primaryKey])).size!==rows.length)throw new Error('Backup faylida takrorlangan yozuvlar bor');
  }
  if(b.data.local_profile.length!==1)throw new Error('Profil topilmadi');
  return b.data;

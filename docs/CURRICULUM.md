@@ -8,7 +8,7 @@ The current implementation milestone is at least 50 lessons per academy. Existin
 
 ## English learning plan
 
-The current foundation section includes 50 lessons and drafts. Further lessons should build progressively through A2, B1 and B2 within the total 150-lesson target. Level placement needs review because lesson count alone does not establish a CEFR level. Learner proficiency is assessed through performance in reading, writing, listening and speaking.
+The English curriculum includes 150 reviewed lessons, from introductions and everyday exchanges to workplace communication, grammar in context and a final project presentation. Level placement needs review because lesson count alone does not establish a CEFR level. Learner proficiency is assessed through performance in reading, writing, listening and speaking.
 
 Each unit introduces vocabulary in context, explains grammar in Uzbek, includes a worked dialogue or reading, and asks the learner to produce their own sentences. Include retrieval practice in later units and an assessment after each module. Speaking tasks should have model responses and explicit self-check criteria. Listening tasks need local audio and transcripts before they can be considered implemented. Audio and pronunciation assessment remain pending.
 

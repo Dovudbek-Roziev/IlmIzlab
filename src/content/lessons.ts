@@ -24,6 +24,13 @@ import { expandPhysicsLesson } from './physics-foundation-expanded';
 import { expandAutoLesson } from './auto-foundation-expanded';
 import { expandEcuLesson } from './ecu-foundation-expanded';
 import { expandItLesson } from './it-foundation-expanded';
+import { completeAppliedLesson } from './it-applied-complete';
+import { itLabs } from './it-labs';
+import { autoWorkshops } from './auto-workshops';
+import { ecuWorkshops } from './ecu-workshops';
+import { physicsWorkshops } from './physics-workshops';
+import { mathWorkshops } from './math-workshops';
+import { englishWorkshops } from './english-workshops';
 import { mathMeasurement } from './math-measurement';
 import { mathAlgebra } from './math-algebra';
 import { mathGeometry } from './math-geometry';
@@ -62,7 +69,7 @@ const lessonCatalog: Lesson[] = [...itNext, ...itApplied, unknownInputLesson, ..
 
 const revisionsById = new Map([englishPronouns, ...englishBasics, ...foundationRevisions].map(lesson => [lesson.id, lesson]));
 const foundationExpansions = {
- it: expandItLesson,
+ it: (lesson: Lesson) => completeAppliedLesson(expandItLesson(lesson)),
  auto: expandAutoLesson,
  ecu: expandEcuLesson,
  physics: expandPhysicsLesson,
@@ -85,6 +92,12 @@ export const curriculumLessons = [
  ...autoCircuitDiagnostics,
  ...javascriptDetails,
  ...arrayQueries,
+ ...itLabs,
+ ...autoWorkshops,
+ ...ecuWorkshops,
+ ...physicsWorkshops,
+ ...mathWorkshops,
+ ...englishWorkshops,
  ...physicsApplied,
  ...autoElectricalModels,
  ...ecuDataAnalysis,

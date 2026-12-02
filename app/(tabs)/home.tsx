@@ -4,7 +4,7 @@ import { lastLesson,studyTotals } from '../../src/database/activity';
 import { loadProfile } from '../../src/database/profile';
 import { getProgress } from '../../src/database/progress';
 import { curriculumLessons, lessons } from '../../src/content/lessons';
-import { Pressable,View,Text,ScrollView,StyleSheet } from 'react-native';
+import { Image,Pressable,View,Text,ScrollView,StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { colors,subjects } from '../../src/design/tokens';
@@ -13,7 +13,7 @@ export default function Home(){
  useFocusEffect(useCallback(()=>{let live=true;S('Yuklanmoqda…');Promise.all([loadProfile(),lastLesson(),studyTotals(),getProgress()]).then(([p,l,t,r])=>{if(live){N(p?.firstName??'');L(l?.lessonId);T(t.reduce((n,x)=>n+x.seconds,0));P(r);S('')}}).catch(()=>{if(live)S('Ma’lumotlarni yuklab bo‘lmadi')});return()=>{live=false}},[]));
  const resume=lessons.find(l=>l.id===last),xp=progress.filter(r=>lessons.some(l=>l.id===r.lessonId)).reduce((n,r)=>n+Math.round(r.best),0);
  return <SafeAreaView edges={['top','left','right']} style={s.screen}><ScrollView contentContainerStyle={s.content}>
- <View style={s.brand}><Ionicons name="book-outline" size={30} color={colors.primary}/><Text style={s.title}>IlmIzlab</Text><Pressable accessibilityLabel="Profil" onPress={()=>router.push('/profile')} style={{marginLeft:'auto',padding:8}}><Ionicons name="person-circle-outline" size={32} color={colors.primary}/></Pressable></View>
+ <View style={s.brand}><Image accessible={false} source={require('../../assets/brand/logo.png')} style={{width:48,height:48}} /><Text style={s.title}>IlmIzlab</Text><Pressable accessibilityLabel="Profil" onPress={()=>router.push('/profile')} style={{marginLeft:'auto',padding:8}}><Ionicons name="person-circle-outline" size={32} color={colors.primary}/></Pressable></View>
  <View style={{gap:6}}><Text style={s.subtitle}>Ilm sari yangi qadam</Text><Text style={s.heading}>Assalomu alaykum{name?', '+name:''}!</Text><Text style={s.subtitle}>Bugun nimani o‘rganamiz?</Text></View>
  {!!status&&<Text style={s.subtitle}>{status}</Text>}
  <View style={s.grid}><View style={s.tile}><Ionicons name="time-outline" size={26} color={colors.primary}/><Text style={s.heading}>{status?'—':Math.floor(seconds/60)+' daq.'}</Text><Text style={s.subtitle}>Jami o‘qish vaqti</Text></View><View style={s.tile}><Ionicons name="trophy-outline" size={26} color={colors.highlight}/><Text style={s.heading}>{status?'—':xp+' XP'}</Text><Text style={s.subtitle}>Jami tajriba</Text></View></View>

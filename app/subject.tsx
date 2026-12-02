@@ -1,11 +1,12 @@
+import { BackButton } from '../src/design/BackButton';
 ﻿import { useCallback, useState } from 'react';
 import { useFocusEffect, useLocalSearchParams, router } from 'expo-router';
-import { ScrollView, Text, Pressable, View, StyleSheet } from 'react-native';
+import { ScrollView, Text, TextInput, Pressable, View, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
 import { curriculumLessons } from '../src/content/lessons';
 import { lessonTargets } from '../src/content/curriculum';
-import { isReadyLesson, readyLessonMinimum } from '../src/content/lesson-quality';
+import { isReadyLesson } from '../src/content/lesson-quality';
 import { revisionExercises } from '../src/content/revision-exercises';
 import type { Lesson } from '../src/content/model';
 import { colors, subjects } from '../src/design/tokens';
@@ -33,6 +34,7 @@ export default function Subject() {
  const { id } = useLocalSearchParams<{ id: string }>();
  const subject = subjects.find(item => item.id === id);
  const [open, setOpen] = useState<number[]>([0]);
+ const [query, setQuery] = useState('');
  const [completed, setCompleted] = useState(new Set<string>());
  const [status, setStatus] = useState('');
  useFocusEffect(useCallback(() => {
@@ -47,39 +49,42 @@ export default function Subject() {
   return () => { active = false; };
  }, [id]));
  const available = curriculumLessons.filter(lesson => lesson.subject === id);
+ const search = query.trim().toLowerCase();
+ const visible = available.filter(lesson => (lesson.title + ' ' + lesson.module).toLowerCase().includes(search));
  const exercises = revisionExercises.filter(lesson => lesson.subject === id);
  const done = available.filter(lesson => completed.has(lesson.id)).length;
 
  return <SafeAreaView style={styles.screen}>
   <ScrollView contentContainerStyle={styles.content}>
-   <Pressable accessibilityRole="button" onPress={() => router.canGoBack() ? router.back() : router.replace('/subjects')} style={styles.back}>
-    <Ionicons name="arrow-back" size={22} color={colors.primary} /><Text style={{ color: colors.primary }}>Fanlar</Text>
-   </Pressable>
+   <BackButton fallback="/subjects" />
    {subject ? <>
     <View style={styles.hero}>
      <Ionicons name={subject.icon} size={36} color={subject.color} />
      <Text accessibilityRole="header" style={styles.title}>{subject.title}</Text>
      <Text style={styles.meta}>{subject.subtitle}</Text>
      <Text style={{ color: colors.text }}>{available.length} ta dars · maqsad {lessonTargets[subject.id]} ta</Text>
-     <Text style={styles.meta}>{available.filter(isReadyLesson).length} ta to‘liq dars · birinchi bosqich {readyLessonMinimum} ta</Text>
+     <Text style={styles.meta}>{available.filter(isReadyLesson).length} ta to‘liq dars</Text>
      <View accessibilityRole="progressbar" accessibilityValue={{ min: 0, max: available.length, now: done }} style={styles.track}>
       <View style={{ height: 6, width: (available.length ? done / available.length * 100 : 0) + '%' as `${number}%`, backgroundColor: subject.color }} />
      </View>
      <Text style={styles.meta}>{status || done + ' ta darsda 80% yoki yuqori natija'}</Text>
     </View>
+    <TextInput accessibilityLabel="Fan ichidan dars qidirish" value={query} onChangeText={setQuery} placeholder="Dars yoki modul nomini qidiring" placeholderTextColor={colors.muted} style={styles.search} />
+    {!!query && <Pressable accessibilityRole="button" onPress={() => setQuery('')} style={styles.back}><Text style={styles.meta}>Qidiruvni tozalash</Text></Pressable>}
+    {!!search && <Text accessibilityLiveRegion="polite" style={styles.meta}>{visible.length ? visible.length + ' ta dars topildi' : 'Mos dars topilmadi'}</Text>}
     {levels.map((title, index) => {
-     const items = available.filter(lesson => lesson.level === index + 1);
+     const items = visible.filter(lesson => lesson.level === index + 1);
      if (!items.length) return null;
-     const expanded = open.includes(index);
+     const expanded = !!search || open.includes(index);
      return <View key={title} style={styles.section}>
-      <Pressable accessibilityRole="button" accessibilityState={{ expanded }} onPress={() => setOpen(current => current.includes(index) ? current.filter(value => value !== index) : [...current, index])} style={styles.sectionHeader}>
+      <Pressable disabled={!!search} accessibilityRole={search ? 'header' : 'button'} accessibilityState={{ expanded }} onPress={() => setOpen(current => current.includes(index) ? current.filter(value => value !== index) : [...current, index])} style={styles.sectionHeader}>
        <View style={{ flex: 1, gap: 5 }}><Text style={styles.heading}>{title}</Text><Text style={styles.meta}>{items.length} ta dars</Text></View>
-       <Ionicons name={expanded ? 'chevron-up' : 'chevron-down'} size={22} color={colors.muted} />
+       {!search && <Ionicons name={expanded ? 'chevron-up' : 'chevron-down'} size={22} color={colors.muted} />}
       </Pressable>
       {expanded && <LessonLinks items={items} completed={completed} />}
      </View>;
     })}
-    {exercises.length > 0 && <View style={styles.section}><Text style={styles.heading}>Mustahkamlash mashqlari</Text><LessonLinks items={exercises} completed={completed} exercise /></View>}
+    {!search && exercises.length > 0 && <View style={styles.section}><Text style={styles.heading}>Mustahkamlash mashqlari</Text><LessonLinks items={exercises} completed={completed} exercise /></View>}
    </> : <Text style={{ color: colors.text }}>Fan topilmadi</Text>}
   </ScrollView>
  </SafeAreaView>;
@@ -87,6 +92,7 @@ export default function Subject() {
 
 const styles = StyleSheet.create({
  screen: { flex: 1, backgroundColor: colors.background },
+ search: { minHeight: 48, borderRadius: 12, paddingHorizontal: 16, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface, color: colors.text, fontSize: 16 },
  content: { padding: 20, paddingBottom: 40, gap: 20, maxWidth: 760, width: '100%', alignSelf: 'center' },
  back: { flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 48 },
  hero: { backgroundColor: colors.elevated, borderRadius: 24, padding: 24, gap: 14 },

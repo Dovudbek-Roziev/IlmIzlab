@@ -1,7 +1,8 @@
+import { BackButton } from '../src/design/BackButton';
 import { useState,useRef } from 'react';
-import { Alert,Text,View,Pressable } from 'react-native';
+import { Alert,Text,ScrollView,Pressable } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { router } from 'expo-router';
+
 import * as DocumentPicker from 'expo-document-picker';
 import * as Sharing from 'expo-sharing';
 import * as FS from 'expo-file-system/legacy';
@@ -26,5 +27,5 @@ export default function Backup(){
  const approved=await new Promise<boolean>(resolve=>Alert.alert('Backup tiklansinmi?','Hozirgi profil va o‘quv natijalari fayldagi ma’lumotlar bilan almashtiriladi.',[{text:'Bekor qilish',style:'cancel',onPress:()=>resolve(false)},{text:'Tiklash',style:'destructive',onPress:()=>resolve(true)}],{cancelable:false}));
  if(approved){await restoreBackup(raw);S('Ma’lumotlar tiklandi');}
  }
- return <SafeAreaView style={{flex:1,backgroundColor:colors.background,padding:24,gap:20}}><Pressable disabled={busy} onPress={()=>router.back()}><Text style={{color:colors.primary,padding:12}}>‹ Orqaga</Text></Pressable><Text style={{color:colors.text,fontSize:28,fontWeight:'800'}}>Backup va Restore</Text><Text style={{color:colors.muted,lineHeight:23}}>Fayl shifrlanmagan. Uni xavfsiz joyda saqlang. Tiklash mavjud ma’lumotlarni almashtiradi.</Text>{[{title:'Backup yaratish',action:exportFile},{title:'Backup faylidan tiklash',action:importFile}].map(x=><Pressable key={x.title} disabled={busy} onPress={()=>void run(x.action)} style={{backgroundColor:colors.surface,padding:20,borderRadius:18,opacity:busy?0.5:1}}><Text style={{color:colors.primary,fontWeight:'700'}}>{x.title}</Text></Pressable>)}<Text style={{color:colors.muted}}>{busy?'Bajarilmoqda…':status}</Text></SafeAreaView>
+ return <SafeAreaView style={{flex:1,backgroundColor:colors.background}}><ScrollView contentContainerStyle={{padding:24,gap:20}}><BackButton disabled={busy} /><Text style={{color:colors.text,fontSize:28,fontWeight:'800'}}>Backup va Restore</Text><Text style={{color:colors.muted,lineHeight:23}}>Fayl shifrlanmagan. Uni xavfsiz joyda saqlang. Tiklash mavjud ma’lumotlarni almashtiradi.</Text>{[{title:'Backup yaratish',action:exportFile},{title:'Backup faylidan tiklash',action:importFile}].map(x=><Pressable key={x.title} disabled={busy} onPress={()=>void run(x.action)} style={{backgroundColor:colors.surface,padding:20,borderRadius:18,opacity:busy?0.5:1}}><Text style={{color:colors.primary,fontWeight:'700'}}>{x.title}</Text></Pressable>)}<Text style={{color:colors.muted}}>{busy?'Bajarilmoqda…':status}</Text></ScrollView></SafeAreaView>
 }

@@ -34,6 +34,7 @@ export function WritingPractice({ block }: { block: Extract<Block, { type: 'writ
     {result === 'correct' ? 'To‘g‘ri!' : result === 'empty' ? 'Javob kiriting.' : 'Javob namunaga mos kelmadi. Shart va yordamni tekshirib, yana urinib ko‘ring.'}
    </Text>
    {result === 'correct' && <Text style={{ color: colors.text, lineHeight: 24 }}>{block.explanation}</Text>}
+  {result === 'retry' && <Text style={{ color: colors.muted, lineHeight: 24 }}>Tekshirish uchun darsda ko‘rsatilgan javob namunasi ishlatiladi.</Text>}
   </View>}
   <Pressable accessibilityRole="button" onPress={() => { setAnswer(''); setResult(null); setShowHint(false); }} style={{ minHeight: 48, justifyContent: 'center' }}>
    <Text style={{ color: colors.muted }}>Qayta boshlash</Text>
